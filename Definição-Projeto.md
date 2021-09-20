@@ -1,1 +1,1 @@
-![](https://github.com/Victor-de-Marqui121/Projeto-Software/blob/main/Projeto%20de%20Software.pdf)
+![Imagem esquematizada sobre o Projeto](https://drive.google.com/file/d/1ZaWhvC0ihz7s5s2q2_UzyKVHNGk-7_V1/view?usp=sharing)
