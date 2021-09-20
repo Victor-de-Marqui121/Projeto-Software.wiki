@@ -1,1 +1,1 @@
-![Imagem esquematizada sobre o Projeto](https://drive.google.com/file/d/1ZaWhvC0ihz7s5s2q2_UzyKVHNGk-7_V1/view?usp=sharing)
+![Imagem esquematizada sobre o Projeto](https://www.canva.com/design/DAEo-85a1CA/9NhPKD5UCxLKKrWmYn7J-w/view?utm_content=DAEo-85a1CA&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
