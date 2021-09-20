@@ -1,1 +1,1 @@
-![Imagem esquematizada sobre o Projeto](https://www.canva.com/design/DAEo-85a1CA/9NhPKD5UCxLKKrWmYn7J-w/view?utm_content=DAEo-85a1CA&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
+![Imagem esquematizada sobre o Projeto](https://github.com/Victor-de-Marqui121/Projeto-Software/blob/main/Esquema%20Projeto.png)
