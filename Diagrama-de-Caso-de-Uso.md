@@ -1,1 +1,2 @@
 <img src="https://github.com/Victor-de-Marqui121/Projeto-Software/blob/main/Caso%20de%20Uso.drawio.png">
+<img src="https://cdn.discordapp.com/attachments/820795354823786508/894045008380964954/Caso_de_Uso_explicacao.png">
