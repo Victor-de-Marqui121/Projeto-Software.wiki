@@ -1,1 +1,1 @@
-<img src="">
+<img src="https://github.com/Victor-de-Marqui121/Projeto-Software/blob/main/diagrama%20de%20sequ%C3%AAncia.png" alt="Diagrama GOSTOSO">
